@@ -1,0 +1,39 @@
+{
+  "name": "phantom-key-derivation",
+  "version": "1.0.0",
+  "description": "演示 Phantom 钱包如何使用同一个助记词生成 secp256k1 和 ed25519 密钥对",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "yarn ts-node src/index.ts",
+    "build": "yarn tsc",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "phantom",
+    "wallet",
+    "solana",
+    "ethereum",
+    "ed25519",
+    "secp256k1"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@noble/ed25519": "^2.2.3",
+    "@noble/secp256k1": "^2.2.3",
+    "@solana/web3.js": "^1.98.0",
+    "@types/node": "^18.11.18",
+    "bip39": "^3.1.0",
+    "ecpair": "^3.0.0-rc.0",
+    "ed25519-hd-key": "^1.3.0",
+    "ethereumjs-wallet": "^1.0.2",
+    "hdkey": "^2.1.0",
+    "tiny-secp256k1": "^2.2.3",
+    "ts-node": "^10.9.1",
+    "typescript": "^4.9.4"
+  },
+  "devDependencies": {
+    "@types/hdkey": "^2.1.0",
+    "bitcoinjs-lib": "^6.1.7"
+  }
+}
